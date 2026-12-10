@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lagye - African Kitchen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Yellowtail&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="main.css">
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="#" aria-label="Lagye home">Lagye</a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" aria-label="Main navigation">
+      <a class="active" href="#">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#experience">Experience</a>
+      <a href="#about">About us</a>
+    </nav>
+    <div class="header-actions">
+      <button class="cart" type="button" aria-label="Shopping cart">
+        <span class="cart-icon">0</span>
+      </button>
+      <a class="login" href="#reservation">Log in</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="experience">
+      <div class="hero-copy">
+        <p class="eyebrow">Authentic African flavour</p>
+        <h1>Come for the <span>Taste.</span><br>Stay for the <strong>Experience.</strong></h1>
+        <p class="hero-text">A joyful table, rich spices and time-honoured recipes made fresh for every guest.</p>
+        <a class="order-button" href="#menu">Order now <span>&#8594;</span></a>
+      </div>
+      <div class="hero-image">
+        <img src="images/hero.png" alt="A colourful platter of African dishes">
+      </div>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow dark">From our kitchen</p>
+          <h2>Popular dishes</h2>
+        </div>
+        <div class="filters" aria-label="Menu categories">
+          <button class="filter active" type="button" data-filter="all">All</button>
+          <button class="filter" type="button" data-filter="mains">Mains</button>
+          <button class="filter" type="button" data-filter="special">Specials</button>
+        </div>
+      </div>
+
+      <div class="dish-grid">
+        <article class="dish-card" data-category="mains">
+          <div class="dish-image"><img src="images/image4.png" alt="Grilled beef with vegetables"></div>
+          <div class="dish-details">
+            <div><p>Traditional favourite</p><h3>Fufu Corn and Country Germa-germa</h3></div>
+            <button class="add-button" type="button" aria-label="Add Fufu Corn and Country Germa-germa to cart">+</button>
+          </div>
+          <div class="dish-meta"><span>25 min</span></div>
+        </article>
+        <article class="dish-card featured" data-category="special">
+          <div class="dish-image"><img src="images/image1.png" alt="Rice and shrimp stew"></div>
+          <div class="dish-details">
+            <div><p>House favourite</p><h3>Plantain and Ndolé</h3></div>
+            <button class="add-button" type="button" aria-label="Add Plantain and Ndole to cart">+</button>
+          </div>
+          <div class="dish-meta"><span>30 min</span></div>
+        </article>
+        <article class="dish-card" data-category="mains">
+          <div class="dish-image"><img src="images/image5.png" alt="Vegetable and meat stew"></div>
+          <div class="dish-details">
+            <div><p>Slow cooked</p><h3>Vegetable and Meat Stew</h3></div>
+            <button class="add-button" type="button" aria-label="Add Vegetable and Meat Stew to cart">+</button>
+          </div>
+          <div class="dish-meta"><span>20 min</span></div>
+        </article>
+        <article class="dish-card" data-category="special">
+          <div class="dish-image"><img src="images/image2.png" alt="Cameroonian vegetable and meat stir-fry"></div>
+          <div class="dish-details">
+            <div><p>Cameroonian classic</p><h3>Poulet DG</h3></div>
+            <button class="add-button" type="button" aria-label="Add Poulet DG to cart">+</button>
+          </div>
+          <div class="dish-meta"><span>35 min</span></div>
+        </article>
+        <article class="dish-card" data-category="special">
+          <div class="dish-image"><img src="images/image6.png" alt="Okok leaf dish"></div>
+          <div class="dish-details">
+            <div><p>From the south</p><h3>Okok</h3></div>
+            <button class="add-button" type="button" aria-label="Add Okok to cart">+</button>
+          </div>
+          <div class="dish-meta"><span>25 min</span></div>
+        </article>
+        <article class="dish-card" data-category="mains">
+          <div class="dish-image"><img src="images/image7.png" alt="Spicy chicken and vegetable dish"></div>
+          <div class="dish-details">
+            <div><p>Rich and spicy</p><h3>Nkwobi and Plantains</h3></div>
+            <button class="add-button" type="button" aria-label="Add Nkwobi and Plantains to cart">+</button>
+          </div>
+          <div class="dish-meta"><span>30 min</span></div>
+        </article>
+        <article class="dish-card" data-category="mains">
+          <div class="dish-image"><img src="images/Screenshot%202026-12-09%20130926.png" alt="Koki corn steamed in leaves"></div>
+          <div class="dish-details">
+            <div><p>Steamed in leaves</p><h3>Koki Corn</h3></div>
+            <button class="add-button" type="button" aria-label="Add Koki Corn to cart">+</button>
+          </div>
+          <div class="dish-meta"><span>40 min</span></div>
+        </article>
+        <article class="dish-card" data-category="special">
+          <div class="dish-image"><img src="images/Screenshot%202026-12-09%20130959.png" alt="Achu served with yellow soup"></div>
+          <div class="dish-details">
+            <div><p>West Cameroon favourite</p><h3>Achu and Yellow Soup</h3></div>
+            <button class="add-button" type="button" aria-label="Add Achu and Yellow Soup to cart">+</button>
+          </div>
+          <div class="dish-meta"><span>35 min</span></div>
+        </article>
+        <article class="dish-card" data-category="mains">
+          <div class="dish-image"><img src="images/Screenshot%202026-12-09%20131041.png" alt="Eru leafy stew with meat"></div>
+          <div class="dish-details">
+            <div><p>Cameroonian leafy stew</p><h3>Eru and Fufu</h3></div>
+            <button class="add-button" type="button" aria-label="Add Eru and Fufu to cart">+</button>
+          </div>
+          <div class="dish-meta"><span>35 min</span></div>
+        </article>
+        <article class="dish-card" data-category="special">
+          <div class="dish-image"><img src="images/Screenshot%202026-12-09%20131111.png" alt="Fish cooked in a rich Cameroonian sauce"></div>
+          <div class="dish-details">
+            <div><p>Traditional Cameroonian soup</p><h3>Banka Soup</h3></div>
+            <button class="add-button" type="button" aria-label="Add Banka Soup to cart">+</button>
+          </div>
+          <div class="dish-meta"><span>30 min</span></div>
+        </article>
+        <article class="dish-card" data-category="special">
+          <div class="dish-image"><img src="images/Screenshot%202026-12-09%20131233.png" alt="Eru served with fufu"></div>
+          <div class="dish-details">
+            <div><p>Southwest Cameroon classic</p><h3>Jollof Rice</h3></div>
+            <button class="add-button" type="button" aria-label="Add Eru and Fufu to cart">+</button>
+          </div>
+          <div class="dish-meta"><span>35 min</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="story" id="about">
+      <img src="images/image7.png" alt="A generous platter of spiced food">
+      <div class="story-copy">
+        <p class="eyebrow dark">Made with heart</p>
+        <h2>Food that brings<br>everyone together.</h2>
+        <p>We cook the way we gather: with generous portions, honest ingredients and a whole lot of care.</p>
+        <a class="text-link" href="#menu">Discover our story <span>&#8594;</span></a>
+      </div>
+    </section>
+
+    <section class="reservation" id="reservation">
+      <div>
+        <p class="eyebrow">Your table is waiting</p>
+        <h2>Come hungry.</h2>
+      </div>
+      <a class="order-button" href="mailto:hello@lagye.com">Reserve a table</a>
+    </section>
+  </main>
+
+  <script>
+    const menuToggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.nav');
+    menuToggle.addEventListener('click', () => {
+      const isOpen = nav.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', isOpen);
+    });
+
+    document.querySelectorAll('.filter').forEach((button) => {
+      button.addEventListener('click', () => {
+        document.querySelector('.filter.active')?.classList.remove('active');
+        button.classList.add('active');
+        const filter = button.dataset.filter;
+        document.querySelectorAll('.dish-card').forEach((card) => {
+          card.hidden = filter !== 'all' && card.dataset.category !== filter;
+        });
+      });
+    });
+
+    document.querySelectorAll('.dish-card').forEach((card) => {
+      const image = card.querySelector('.dish-image img');
+      const heading = card.querySelector('.dish-details h3');
+      const addButton = card.querySelector('.add-button');
+      const storageKey = `lagye-dish-name:${image.getAttribute('src')}`;
+      const savedName = localStorage.getItem(storageKey);
+
+      if (savedName) {
+        heading.textContent = savedName;
+        addButton.setAttribute('aria-label', `Add ${savedName} to cart`);
+      }
+    });
+
+    let cartCount = 0;
+    const cartIcon = document.querySelector('.cart-icon');
+    document.querySelectorAll('.add-button').forEach((button) => {
+      button.addEventListener('click', () => {
+        cartCount += 1;
+        cartIcon.textContent = cartCount;
+        button.textContent = '✓';
+        button.classList.add('added');
+        setTimeout(() => {
+          button.textContent = '+';
+          button.classList.remove('added');
+        }, 900);
+      });
+    });
+  </script>
+</body>
+</html>
